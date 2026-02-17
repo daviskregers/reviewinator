@@ -3,6 +3,9 @@
 A CLI tool that fetches unresolved GitHub pull request review threads and saves them as a markdown file, intended for AI agents to read and act on.
 100% vibe coded.
 
+The idea behind it is that the last time I fed a PR to a agent, it took way too many tokens.
+In this case this provides a tool that provides lean interface for fetching the comments - a single markdown file containing locations and the comments themselves.
+
 ## Prerequisites
 
 - **Go 1.21+** - [Install Go](https://go.dev/dl/)
